@@ -1,0 +1,13 @@
+Welcome to the confidential-cloud-native-primitives wiki! In this wiki, it demonstrates architecture of Confidential Cloud Native Primitives (CCNP)
+
+## 1. Design
+
+`CCNP` includes several micro-services as BaaS(Backend as a Service) to provides cloud native measurement, then exposes `CC trusted API` via cloud native SDK:
+
+- Services are designed to hide the complexity of different TEE platforms and provides common interfaces and scalability for cloud-native environment to address the fetching the fetching of quote, measurement and event log.
+
+- SDK is provided to simplify the use of the service interface for development, it covers communication to the service and parses the results from the services. With such SDK, users can perform related actions with one simple API call.
+
+- A `CCNP` device plugin is provided as the dependency for services such as Quote Server and Measurement Server. It will help with device mount and folder injection within the service.
+
+![](docs/ccnp_arch.png)

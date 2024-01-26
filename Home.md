@@ -10,4 +10,4 @@ Welcome to the confidential-cloud-native-primitives wiki! In this wiki, it demon
 
 - A `CCNP` device plugin is provided as the dependency for services such as Quote Server and Measurement Server. It will help with device mount and folder injection within the service.
 
-<img width="517" alt="image" src="https://github.com/intel/confidential-cloud-native-primitives/assets/90233733/c5671ec7-a0f5-4a48-b77b-550235ad9b58">
+<img width="900" alt="image" src="https://github.com/intel/confidential-cloud-native-primitives/assets/90233733/c5671ec7-a0f5-4a48-b77b-550235ad9b58">
